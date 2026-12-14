@@ -23,9 +23,9 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Ký xong bao nhiêu ngày thì khách thấy kết quả đo được (★) | Chưa đo được, làm được trong 2 tuần | Cần log thời điểm ký và thời điểm giáo viên duyệt bài đầu tiên (xuất từ hệ thống duyệt) |
+| Tổng cơ hội đang có ÷ chỉ tiêu doanh thu quý | Chưa đo được, làm được trong 2 tuần | Cần gắn giai đoạn và chỉ tiêu quý cho từng cơ hội trong CRM |
+| % hợp đồng chết ở khâu duyệt an toàn, phòng mua hàng | Chưa đo được, làm được trong 2 tuần | Cần gắn lý do dừng cho từng hợp đồng ở khâu duyệt |
+| % khách chạy thử rồi ký thật | Chưa đo được, làm được trong 2 tuần | Cần danh sách khách chạy thử và trạng thái ký trong CRM |
+| % người được cấp tài khoản thật sự dùng | Chưa đo được, làm được trong 2 tuần | Cần log tài khoản và bài duyệt theo tuần |
+| Một khách chiếm bao nhiêu % doanh thu | Đo được hôm nay | Khối 1 của Day 24 (sheet 2, dòng 21): 55% doanh thu đến từ khách dùng nhiều |

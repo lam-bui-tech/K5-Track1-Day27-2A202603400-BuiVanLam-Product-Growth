@@ -9,41 +9,41 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
 - Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 1 · S1 ⏹
+- NẾU: S1 (ngày từ ký đến kết quả đo được) > 60 ngày
+- TRONG: 2 tuần liên tiếp
+- VÀ: ≥ 3 khách ký mới trong 2 tuần đó
+- THÌ: dừng ký khách mới; gọi 3 khách chậm nhất để đặt lịch duyệt bài trong tuần tới
+- KHÔNG THÌ: không giảm giá để kéo khách vào
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · V1 ⏹
+- NẾU: V1 (% khách chạy thử rồi ký thật) < 35%
+- TRONG: 1 quý
+- VÀ: ≥ 10 khách đã chạy thử trong quý
+- THÌ: dừng mở chạy thử mới; đổi gói chạy thử thành 30 ngày có hỗ trợ, bắt đầu từ sáng thứ Hai tới
+- KHÔNG THÌ: không hạ giá gói năm để bù
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · V2
+- NẾU: V2 (% tài khoản được cấp thật sự dùng) < 30%
+- TRONG: 2 tuần
+- VÀ: ≥ 20 tài khoản được cấp
+- THÌ: gọi 5 tài khoản không dùng để hỏi lý do; thu hồi tài khoản cấp dư
+- KHÔNG THÌ: không cấp thêm tài khoản cho trung tâm đang thấp
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · V3 ⏹
+- NẾU: V3 (tiền AI ÷ doanh thu sau chia) > 24%
+- TRONG: 2 tháng liên tiếp
+- THÌ: đóng băng đổi sang model lớn hơn; chuyển việc đơn giản sang model rẻ hơn trong 1 tuần
+- KHÔNG THÌ: không hạ giá từng bài xuống dưới giá sàn 4.858đ
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · S3
+- NẾU: S3 (% hợp đồng chết ở khâu duyệt) > 20%
+- TRONG: 1 tháng
+- VÀ: ≥ 5 hợp đồng đến khâu duyệt
+- THÌ: gọi phòng mua hàng lấy 3 lý do chết hàng đầu; sửa tài liệu duyệt trong 2 tuần
+- KHÔNG THÌ: không bỏ qua bước duyệt để kịp hợp đồng
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi đẩy V1 lên bằng cách giảm giá, V3 không được vượt 24%; vượt thì thay đổi đó không tính là thắng.
+- Khi đẩy S2 (cơ hội ÷ chỉ tiêu) lên, S1 không được đỏ (> 60 ngày); đỏ thì dừng tăng S2.

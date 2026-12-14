@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: S1 · ngày từ ký đến kết quả đo được, hiện 40 ngày (giả định), VÀNG.
+- Luật chạy đầu tiên: chưa có luật nào chạy với số giả định; gần nhất là Luật 2 (V1 = 45%, còn 10 điểm nữa tới ngưỡng đỏ 35%).
+- Tôi sẽ KHÔNG: hạ giá gói năm để bù khi V1 đỏ (vế KHÔNG THÌ của Luật 2).
