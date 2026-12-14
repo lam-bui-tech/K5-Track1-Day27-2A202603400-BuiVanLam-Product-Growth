@@ -4,14 +4,14 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Trung tâm ngoại ngữ trả phí cố định 3,9 triệu/tháng cho 600 bài, vượt thì 5.500đ/bài. Đối tác phân phối giữ 20% doanh thu nhưng không phải người mua.
+- Ai dùng: Giáo viên của trung tâm. Họ làm việc trong giao diện ChấmNhanh, chấm và duyệt bài trước khi trả kết quả cho học viên. Đây là nhân viên của cùng trung tâm đã trả tiền.
+- Chạm người dùng cuối: Không. Học viên không nhận gì trực tiếp từ ChấmNhanh; giáo viên duyệt bài trước khi gửi kết quả. Đối tác phân phối không tiếp xúc hay giữ dữ liệu bài làm của học viên, nên đối tác chỉ là kênh bán.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2B
+- Câu chốt: Chúng tôi là B2B vì tiền đến từ trung tâm ngoại ngữ, người dùng là giáo viên của chính trung tâm đó, và học viên chỉ nhận kết quả đã được giáo viên duyệt, không qua sản phẩm của chúng tôi. Đối tác phân phối chỉ là kênh bán, không chạm người dùng cuối.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
